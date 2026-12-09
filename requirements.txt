@@ -1,0 +1,15 @@
+# Core scientific & cheminformatics stack
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+rdkit>=2023.9.1
+
+# Local LLM / 8-GPU A100 screening & PyTorch GCN baseline
+torch>=2.2.0
+transformers>=4.44.0
+accelerate>=0.33.0
+
+# Optional training-free upstream priors (ChEMBL 37 ONNX & ADMET-AI)
+onnxruntime>=1.17.0
+admet-ai>=1.3.0
